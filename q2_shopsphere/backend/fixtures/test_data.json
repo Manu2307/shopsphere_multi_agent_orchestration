@@ -1,0 +1,304 @@
+{
+  "products": [
+    {
+      "sku": "NIKE-AM90-BLK",
+      "name": "Nike Air Max 90",
+      "category": "sneakers",
+      "price": 129.99,
+      "brand": "Nike",
+      "stock": 25,
+      "image_url": "/images/products/NIKE-AM90-BLK.jpg"
+    },
+    {
+      "sku": "ADIDAS-UB22-WHT",
+      "name": "Adidas Ultraboost 22",
+      "category": "running shoes",
+      "price": 189.99,
+      "brand": "Adidas",
+      "stock": 18,
+      "image_url": "/images/products/ADIDAS-UB22-WHT.jpg"
+    },
+    {
+      "sku": "NB-1080V12-BLU",
+      "name": "New Balance Fresh Foam 1080v12",
+      "category": "running shoes",
+      "price": 159.99,
+      "brand": "New Balance",
+      "stock": 22,
+      "image_url": "/images/products/NB-1080V12-BLU.jpg"
+    },
+    {
+      "sku": "ASICS-GN24-GRY",
+      "name": "ASICS Gel-Nimbus 24",
+      "category": "running shoes",
+      "price": 169.99,
+      "brand": "ASICS",
+      "stock": 15,
+      "image_url": "/images/products/ASICS-GN24-GRY.jpg"
+    },
+    {
+      "sku": "HOKA-CLFT8-BLK",
+      "name": "Hoka Clifton 8",
+      "category": "running shoes",
+      "price": 139.99,
+      "brand": "Hoka",
+      "stock": 20,
+      "image_url": "/images/products/HOKA-CLFT8-BLK.jpg"
+    },
+    {
+      "sku": "APPLE-AW9-GPS",
+      "name": "Apple Watch Series 9 GPS",
+      "category": "electronics",
+      "price": 399.0,
+      "brand": "Apple",
+      "stock": 35,
+      "image_url": "/images/products/APPLE-AW9-GPS.jpg"
+    },
+    {
+      "sku": "SONY-WH1000XM5",
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "category": "electronics",
+      "price": 399.99,
+      "brand": "Sony",
+      "stock": 12,
+      "image_url": "/images/products/SONY-WH1000XM5.jpg"
+    },
+    {
+      "sku": "AIRPODS-PRO2",
+      "name": "Apple AirPods Pro 2nd Generation",
+      "category": "electronics",
+      "price": 249.0,
+      "brand": "Apple",
+      "stock": 40,
+      "image_url": "/images/products/AIRPODS-PRO2.jpg"
+    },
+    {
+      "sku": "LEVI-501-INDIGO",
+      "name": "Levi's 501 Original Fit Jeans",
+      "category": "clothing",
+      "price": 89.5,
+      "brand": "Levi's",
+      "stock": 50,
+      "image_url": "/images/products/LEVI-501-INDIGO.jpg"
+    },
+    {
+      "sku": "TNFACE-NUPTSE",
+      "name": "The North Face 1996 Retro Nuptse Jacket",
+      "category": "clothing",
+      "price": 329.0,
+      "brand": "The North Face",
+      "stock": 10,
+      "image_url": "/images/products/TNFACE-NUPTSE.jpg"
+    },
+    {
+      "sku": "PATAGONIA-BETTER",
+      "name": "Patagonia Better Sweater Fleece Jacket",
+      "category": "clothing",
+      "price": 139.0,
+      "brand": "Patagonia",
+      "stock": 28,
+      "image_url": "/images/products/PATAGONIA-BETTER.jpg"
+    },
+    {
+      "sku": "PUMA-SUEDE-BLK",
+      "name": "Puma Suede Classic",
+      "category": "sneakers",
+      "price": 75.0,
+      "brand": "Puma",
+      "stock": 35,
+      "image_url": "/images/products/PUMA-SUEDE-BLK.jpg"
+    }
+  ],
+  "recommendations": {
+    "user_001": [
+      "NIKE-AM90-BLK",
+      "ASICS-GN24-GRY",
+      "HOKA-CLFT8-BLK"
+    ],
+    "user_002": [
+      "APPLE-AW9-GPS",
+      "SONY-WH1000XM5",
+      "AIRPODS-PRO2"
+    ],
+    "user_003": [
+      "ADIDAS-UB22-WHT",
+      "NB-1080V12-BLU",
+      "PUMA-SUEDE-BLK"
+    ]
+  },
+  "inventory_by_store": {
+    "new_york": {
+      "NIKE-AM90-BLK": 10,
+      "ADIDAS-UB22-WHT": 8,
+      "NB-1080V12-BLU": 12,
+      "APPLE-AW9-GPS": 15
+    },
+    "los_angeles": {
+      "ASICS-GN24-GRY": 8,
+      "HOKA-CLFT8-BLK": 12,
+      "SONY-WH1000XM5": 6,
+      "AIRPODS-PRO2": 20
+    },
+    "chicago": {
+      "LEVI-501-INDIGO": 25,
+      "TNFACE-NUPTSE": 5,
+      "PATAGONIA-BETTER": 15,
+      "PUMA-SUEDE-BLK": 18
+    }
+  },
+  "coupons": [
+    {
+      "code": "SUMMER20",
+      "discount_pct": 20,
+      "min_cart": 50.0,
+      "description": "Summer Sale 20% Off"
+    },
+    {
+      "code": "WELCOME10",
+      "discount_pct": 10,
+      "min_cart": 0.0,
+      "description": "Welcome 10% Off"
+    },
+    {
+      "code": "FLASH50",
+      "discount_pct": 50,
+      "min_cart": 200.0,
+      "description": "Flash Sale 50% Off"
+    },
+    {
+      "code": "SAVE15",
+      "discount_pct": 15,
+      "min_cart": 100.0,
+      "description": "15% Off on orders above $100"
+    }
+  ],
+  "stores": [
+    {
+      "slug": "new_york",
+      "name": "New York",
+      "address": "150 5th Avenue, New York, NY 10011",
+      "phone": "+1-212-555-0101",
+      "hours": {
+        "Monday": "09:00 AM \u2013 09:00 PM",
+        "Tuesday": "09:00 AM \u2013 09:00 PM",
+        "Wednesday": "09:00 AM \u2013 09:00 PM",
+        "Thursday": "09:00 AM \u2013 09:00 PM",
+        "Friday": "09:00 AM \u2013 10:00 PM",
+        "Saturday": "10:00 AM \u2013 10:00 PM",
+        "Sunday": "11:00 AM \u2013 07:00 PM"
+      }
+    },
+    {
+      "slug": "los_angeles",
+      "name": "Los Angeles",
+      "address": "8500 Beverly Blvd, Los Angeles, CA 90048",
+      "phone": "+1-310-555-0202",
+      "hours": {
+        "Monday": "10:00 AM \u2013 08:00 PM",
+        "Tuesday": "10:00 AM \u2013 08:00 PM",
+        "Wednesday": "10:00 AM \u2013 08:00 PM",
+        "Thursday": "10:00 AM \u2013 08:00 PM",
+        "Friday": "10:00 AM \u2013 09:00 PM",
+        "Saturday": "09:00 AM \u2013 09:00 PM",
+        "Sunday": "11:00 AM \u2013 06:00 PM"
+      }
+    },
+    {
+      "slug": "chicago",
+      "name": "Chicago",
+      "address": "600 N Michigan Ave, Chicago, IL 60611",
+      "phone": "+1-312-555-0303",
+      "hours": {
+        "Monday": "09:00 AM \u2013 08:00 PM",
+        "Tuesday": "09:00 AM \u2013 08:00 PM",
+        "Wednesday": "09:00 AM \u2013 08:00 PM",
+        "Thursday": "09:00 AM \u2013 08:00 PM",
+        "Friday": "09:00 AM \u2013 09:00 PM",
+        "Saturday": "10:00 AM \u2013 09:00 PM",
+        "Sunday": "12:00 PM \u2013 06:00 PM"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "CC-4821",
+      "customer_email": "alice@example.com",
+      "status": "shipped",
+      "tracking_number": "TRK-98123",
+      "total": 129.99,
+      "items": [
+        {
+          "sku": "NIKE-AM90-BLK",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "order_number": "CC-3300",
+      "customer_email": "bob@example.com",
+      "status": "delivered",
+      "tracking_number": "TRK-77410",
+      "total": 648.99,
+      "items": [
+        {
+          "sku": "AIRPODS-PRO2",
+          "qty": 1
+        },
+        {
+          "sku": "APPLE-AW9-GPS",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "order_number": "CC-5512",
+      "customer_email": "carol@example.com",
+      "status": "processing",
+      "tracking_number": null,
+      "total": 268.5,
+      "items": [
+        {
+          "sku": "LEVI-501-INDIGO",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "order_number": "CC-6789",
+      "customer_email": "dave@example.com",
+      "status": "cancelled",
+      "tracking_number": null,
+      "total": 329.0,
+      "items": [
+        {
+          "sku": "TNFACE-NUPTSE",
+          "qty": 1
+        }
+      ]
+    }
+  ],
+  "shipments": {
+    "TRK-98123": {
+      "carrier": "FedEx",
+      "status": "In Transit",
+      "last_location": "Memphis, TN",
+      "estimated_delivery": "2026-05-22",
+      "events": [
+        "2026-05-18 09:00 \u2014 Picked up from warehouse",
+        "2026-05-18 18:00 \u2014 Departed Memphis sort facility",
+        "2026-05-19 06:00 \u2014 Arrived Chicago hub"
+      ]
+    },
+    "TRK-77410": {
+      "carrier": "UPS",
+      "status": "Delivered",
+      "last_location": "Customer address",
+      "estimated_delivery": "2026-05-15",
+      "events": [
+        "2026-05-13 10:00 \u2014 Picked up",
+        "2026-05-14 14:00 \u2014 In transit",
+        "2026-05-15 11:30 \u2014 Delivered"
+      ]
+    }
+  }
+}

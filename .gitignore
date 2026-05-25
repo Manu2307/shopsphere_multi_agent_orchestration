@@ -1,0 +1,93 @@
+# =============================================================================
+# ShopSphere / gen-ai-assignments — Git ignore
+# =============================================================================
+
+# --- Secrets & local environment ---
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Keep the template (do not ignore):
+# .env.example
+
+# --- Python virtual environments ---
+myenv/
+venv/
+.venv/
+env/
+ENV/
+
+# --- Python bytecode & caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# --- Packaging / build ---
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+# --- Test & coverage ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# --- Type checkers & linters ---
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+
+# --- IDE / editor ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# --- OS files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Logs & runtime ---
+*.log
+logs/
+*.pid
+*.seed
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Local databases (if created outside Docker) ---
+*.sqlite
+*.sqlite3
+*.db
+
+# --- Docker local overrides (optional compose overrides) ---
+docker-compose.override.yml

@@ -1,0 +1,45 @@
+# ==============================================================================
+# ShopSphere — Q2 Assignment Requirements
+# Intelligent Retail Assistant Platform (Agent / Deep Agent / Multi-Agent)
+# ==============================================================================
+# Install: pip install -r requirements.txt
+# Run Part A: python -m q2_shopsphere.part_a_basic_agent
+# Run Part B: python -m q2_shopsphere.part_b_deep_agent
+# Run Part C: python -m q2_shopsphere.part_c_multi_agent
+# Run Demo:   bash q2_shopsphere/start.sh
+
+# --- LangChain Core Stack ---
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+
+# --- LLM Provider: Google Gemini ---
+langchain-google-genai>=2.0.0
+
+# --- LLM Provider: OpenAI (optional, for swap-in) ---
+langchain-openai>=0.2.0
+
+# --- Web Search: Tavily (Part B) ---
+tavily-python>=0.5.0
+
+# --- Web Framework (Backend) ---
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+
+# --- Environment variable management ---
+python-dotenv>=1.0.0
+
+# --- Data validation ---
+pydantic>=2.0.0
+email-validator>=2.0.0
+
+# --- Authentication (JWT) ---
+PyJWT>=2.0.0
+
+# --- Database (PostgreSQL + SQLAlchemy) ---
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+alembic>=1.13.0
+
+# --- Optional: OpenAI (alternate LLM provider) ---
+openai>=1.0.0

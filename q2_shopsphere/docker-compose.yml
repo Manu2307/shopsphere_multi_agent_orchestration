@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:18.4
+    container_name: shopsphere-postgres
+    restart: unless-stopped
+    ports:
+      - "5433:5432"
+    environment:
+      POSTGRES_USER: shopsphere
+      POSTGRES_PASSWORD: shopsphere123
+      POSTGRES_DB: shopsphere_db
+    volumes:
+      # PG 18+ expects the mount at /var/lib/postgresql (not .../data); see docker-library/postgres#1259
+      - shopsphere_pgdata:/var/lib/postgresql
+
+volumes:
+  shopsphere_pgdata:
